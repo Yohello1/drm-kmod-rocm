@@ -40,7 +40,6 @@
 #include "kfd_debug.h"
 
 #ifndef pr_debug_ratelimited
-#define pr_debug_ratelimited pr_debug
 #endif
 
 /* Size of the per-pipe EOP queue */
